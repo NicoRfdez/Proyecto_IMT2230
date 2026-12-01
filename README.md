@@ -13,3 +13,4 @@ Archivos del proyecto:
 - `proyecto.pdf`: Enunciado del proyecto.
 - `data/corpus_letras.csv`: Archivo con el corpus de letras de canciones, sigue la estructura `artist,title,lyrics`.
 - `librerias_necesarias.txt`: Archivo con las librerias necesarias para el proyecto.
+- `proyecto_IMT2230.ipynb`: Notebook con el desarrollo del proyecto.
